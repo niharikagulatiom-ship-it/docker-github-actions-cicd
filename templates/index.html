@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Task Manager</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            margin: 0;
+            padding: 50px 20px;
+        }
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: #1e293b;
+            padding: 35px;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px #0005;
+        }
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+        .badge {
+            display: inline-block;
+            background: #14532d;
+            color: #86efac;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+        .add-form {
+            display: flex;
+            gap: 10px;
+            margin: 30px 0;
+        }
+        input {
+            flex: 1;
+            min-width: 0;
+            padding: 14px;
+            border: 1px solid #475569;
+            border-radius: 8px;
+            background: #0f172a;
+            color: white;
+        }
+        button {
+            background: #0284c7;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .task {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            background: #334155;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+        .delete {
+            background: #dc2626;
+        }
+        footer {
+            text-align: center;
+            color: #94a3b8;
+            margin-top: 35px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <span class="badge">Application Online</span>
+
+    <h1>DevOps Task Manager</h1>
+
+    <p class="subtitle">
+        A containerized application powered by
+        Docker and GitHub Actions.
+    </p>
+
+    <form class="add-form" action="/add" method="POST">
+        <input type="text" name="task"
+               placeholder="Enter a new task..." required>
+        <button type="submit">Add Task</button>
+    </form>
+
+    <h3>Total Tasks: {{ tasks|length }}</h3>
+
+    {% for task in tasks %}
+    <div class="task">
+        <span>{{ task }}</span>
+        <form action="/delete/{{ loop.index0 }}" method="POST">
+            <button class="delete">Delete</button>
+        </form>
+    </div>
+    {% else %}
+        <p class="subtitle">No tasks yet. Add your first task!</p>
+    {% endfor %}
+
+    <footer>
+        Docker | Flask | GitHub Actions | CI/CD
+        <br><br>
+        Developed by Niharika Gulati | Version 1.0
+    </footer>
+
+</div>
+
+</body>
+</html>
