@@ -1,18 +1,18 @@
-\# Automated Docker CI/CD Pipeline using GitHub Actions
+# Automated Docker CI/CD Pipeline using GitHub Actions
 
 
 
-\[!\[Docker CI/CD Pipeline](https://github.com/niharikagulatiom-ship-it/docker-github-actions-cicd/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/niharikagulatiom-ship-it/docker-github-actions-cicd/actions)
+[![Docker CI/CD Pipeline](https://github.com/niharikagulatiom-ship-it/docker-github-actions-cicd/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/niharikagulatiom-ship-it/docker-github-actions-cicd/actions)
 
-!\[Docker](https://img.shields.io/badge/Docker-Containerization-blue)
+![Docker](https://img.shields.io/badge/Docker-Containerization-blue)
 
-!\[Python](https://img.shields.io/badge/Python-3.12-green)
+![Python](https://img.shields.io/badge/Python-3.12-green)
 
-!\[Tests](https://img.shields.io/badge/Tests-4%20Passed-brightgreen)
+![Tests](https://img.shields.io/badge/Tests-4%20Passed-brightgreen)
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -20,31 +20,31 @@ An automated CI/CD pipeline for a containerized Flask Task Manager application u
 
 
 
-\## Technologies Used
+## Technologies Used
 
 
 
-\- Docker
+- Docker
 
-\- Docker Compose
+- Docker Compose
 
-\- Git and GitHub
+- Git and GitHub
 
-\- GitHub Actions
+- GitHub Actions
 
-\- Docker Hub
+- Docker Hub
 
-\- Python Flask
+- Python Flask
 
-\- pytest
+- pytest
 
-\- HTML and CSS
+- HTML and CSS
 
-\- YAML
+- YAML
 
 
 
-\## Project Architecture
+## Project Architecture
 
 
 
@@ -72,51 +72,51 @@ flowchart TD
 
 
 
-\## Key Features
+## Key Features
 
 
 
-\- Containerized Flask web application.
+- Containerized Flask web application.
 
-\- Automated CI/CD workflow triggered by Git pushes.
+- Automated CI/CD workflow triggered by Git pushes.
 
-\- Four automated application tests.
+- Four automated application tests.
 
-\- Secure credential management using GitHub Secrets.
+- Secure credential management using GitHub Secrets.
 
-\- Automated Docker image building and publishing.
+- Automated Docker image building and publishing.
 
-\- Image versioning using Git commit SHA.
+- Image versioning using Git commit SHA.
 
-\- Application health-check endpoint.
+- Application health-check endpoint.
 
-\- Optimized Docker build context using .dockerignore.
+- Optimized Docker build context using .dockerignore.
 
-\- Successful automated application update from Version 1.0 to Version 2.0.
-
-
-
-\## CI/CD Pipeline Stages
+- Successful automated application update from Version 1.0 to Version 2.0.
 
 
 
-1\. Checkout source code.
-
-2\. Configure Python environment.
-
-3\. Install application dependencies.
-
-4\. Execute automated tests.
-
-5\. Authenticate with Docker Hub.
-
-6\. Build and tag the Docker image.
-
-7\. Publish the image to Docker Hub.
+## CI/CD Pipeline Stages
 
 
 
-\## Run the Application
+1. Checkout source code.
+
+2. Configure Python environment.
+
+3. Install application dependencies.
+
+4. Execute automated tests.
+
+5. Authenticate with Docker Hub.
+
+6. Build and tag the Docker image.
+
+7. Publish the image to Docker Hub.
+
+
+
+## Run the Application
 
 
 
@@ -148,7 +148,7 @@ Access the application at http://localhost:5000
 
 
 
-\## Run Using Docker Compose
+## Run Using Docker Compose
 
 
 
@@ -160,7 +160,7 @@ docker compose up -d --build
 
 
 
-\## Automated Testing
+## Automated Testing
 
 
 
@@ -176,21 +176,21 @@ All four application tests passed successfully.
 
 
 
-\## Project Results
+## Project Results
 
 
 
-\- Initial configured pipeline completed in 55 seconds.
+- Initial configured pipeline completed in 55 seconds.
 
-\- Version 2.0 pipeline completed in approximately 60 seconds.
+- Version 2.0 pipeline completed in approximately 60 seconds.
 
-\- Successfully published Docker images with latest and commit SHA tags.
+- Successfully published Docker images with latest and commit SHA tags.
 
-\- Verified the updated application using the published Docker image.
+- Verified the updated application using the published Docker image.
 
 
 
-\## Docker Hub
+## Docker Hub
 
 
 
@@ -198,23 +198,23 @@ https://hub.docker.com/r/niharika012/devops-task-manager
 
 
 
-\## Application Preview
+## Application Preview
 
 
 
-!\[Task Manager Version 2.0](screenshots/15-version-2-application-working.png)
+![Task Manager Version 2.0](screenshots/15-version-2-application-working.png)
 
 
 
-\## CI/CD Pipeline Execution
+## CI/CD Pipeline Execution
 
 
 
-!\[Successful Pipeline](screenshots/10-cicd-pipeline-success.png)
+![Successful Pipeline](screenshots/10-cicd-pipeline-success.png)
 
 
 
-\## Screenshots
+## Screenshots
 
 
 
@@ -222,7 +222,7 @@ Detailed project execution screenshots are available in the screenshots director
 
 
 
-\## Learning Outcomes
+## Learning Outcomes
 
 
 
@@ -230,7 +230,7 @@ Gained practical experience in CI/CD automation, containerization, version contr
 
 
 
-\## Project Limitations
+## Project Limitations
 
 
 
@@ -238,7 +238,7 @@ This is an educational project. Tasks are stored in memory, and the application 
 
 
 
-\## Author
+## Author
 
 
 
